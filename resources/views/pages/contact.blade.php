@@ -204,7 +204,7 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
                     <span style="font-size: 13px; font-weight: 600; color: #1e293b;">One-Time License</span>
                     <span class="w-px h-4 flex-shrink-0" style="background: #e2e8f0;"></span>
-                    <span style="font-size: 22px; font-weight: 900; color: #1d4ed8; line-height: 1;">$4,999</span>
+                    <span style="font-size: 22px; font-weight: 900; color: #1d4ed8; line-height: 1;">$5,999</span>
                     <span style="font-size: 11px; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.06em;">Fixed</span>
                 </div>
 
@@ -396,7 +396,7 @@
                                 <button type="submit" id="cfSubmitBtn"
                                     class="btn-cta w-full flex items-center justify-center gap-2.5 px-6 py-[14px] rounded-xl font-bold text-[15px] text-white"
                                     style="background: linear-gradient(135deg, #1d4ed8, #3B82F6); box-shadow: 0 4px 24px rgba(59,130,246,0.35);">
-                                    <span>Request License Demo &mdash; $4,999 One-Time</span>
+                                    <span>Request License Demo &mdash; $5,999 One-Time</span>
                                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                                 </button>
                                 <p class="text-center mt-2.5" style="font-size: 11.5px; color: #94a3b8;">No obligation &middot; We respond within 4 hours &middot; 100% private</p>

@@ -499,7 +499,7 @@
                             <div class="hbp-price-label">One-Time Investment</div>
                             <div class="hbp-price-amount">
                                 <span class="hbp-price-currency">$</span>
-                                <span class="hbp-price-number">4,999</span>
+                                <span class="hbp-price-number">5,999</span>
                             </div>
                             <div class="hbp-price-note">
                                 <span class="hbp-price-note-chip">
