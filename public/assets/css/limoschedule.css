@@ -1132,3 +1132,8 @@ html, body { overflow-x: hidden; }
 .hbp-demo__body .hbp-tag, .hbp-price__main .hbp-tag { align-self: flex-start; }
 .hbp-btn svg, .hbp-link svg { width: 16px; height: 16px; flex-shrink: 0; }
 button.hbp-nav-dd__btn { display: inline-flex; align-items: center; gap: 4px; }
+.hbp-suppliers { margin-top: 48px; display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; background: #fff; border: 1px solid var(--hbp-border); border-radius: var(--hbp-radius); padding: 28px; }
+@media (min-width: 900px) { .hbp-suppliers { grid-template-columns: .9fr 1.1fr; } }
+.hbp-supplier-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 640px) { .hbp-supplier-list { grid-template-columns: repeat(3, 1fr); } }
+.hbp-supplier-list li { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 56px; padding: 10px; border: 1px solid var(--hbp-border); border-radius: 8px; background: var(--hbp-surface); font-size: .9375rem; font-weight: 700; color: var(--hbp-ink); letter-spacing: -0.01em; }
