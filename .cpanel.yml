@@ -1,0 +1,16 @@
+---
+# cPanel Git deployment for hotelbookingpanel.com
+# cPanel → Git™ Version Control → Manage → Pull or Deploy:
+#   1) "Update from Remote"  (pulls the latest commit from GitHub)
+#   2) "Deploy HEAD Commit"  (runs the tasks below)
+# Copies tracked app files into the live site. Never touches .env, vendor/, storage/,
+# public/uploads/ or the demo./chat. subdomain folders.
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/hotelbookingpane/public_html/
+    - /bin/cp -Rf app bootstrap config database resources routes $DEPLOYPATH
+    - /bin/cp -Rf public/assets public/logo public/index.php public/robots.txt public/favicon.ico $DEPLOYPATH/public/
+    - /bin/cp -f artisan composer.json composer.lock index.php favicon.ico $DEPLOYPATH
+    - /bin/rm -f $DEPLOYPATH/bootstrap/cache/config.php $DEPLOYPATH/bootstrap/cache/routes-v7.php
+    - /bin/rm -f $DEPLOYPATH/storage/framework/views/*.php
+    - cd $DEPLOYPATH && /usr/local/bin/php artisan migrate --force
