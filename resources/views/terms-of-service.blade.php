@@ -14,7 +14,7 @@
         position: absolute;
         top: -160px; right: -160px;
         width: 500px; height: 500px;
-        background: radial-gradient(circle, rgba(59,130,246,0.08) 0%, transparent 70%);
+        background: rgba(59,130,246,0.08);
         border-radius: 50%;
         pointer-events: none;
     }
@@ -23,7 +23,7 @@
         position: absolute;
         top: 0; left: 0; right: 0;
         height: 3px;
-        background: linear-gradient(90deg, transparent 0%, #3B82F6 30%, #60a5fa 70%, transparent 100%);
+        background: #60a5fa;
     }
     .tos-badge {
         display: inline-flex;
@@ -49,7 +49,7 @@
         margin-bottom: 14px;
     }
     .tos-title span {
-        background: linear-gradient(135deg, #1d4ed8, #3B82F6 60%, #60a5fa);
+        background: #3B82F6;
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         background-clip: text;
