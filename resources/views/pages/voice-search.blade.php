@@ -2,9 +2,9 @@
 
 @section('content')
 <section id="voice-search" class="relative py-28 lg:py-36 overflow-hidden" style="background: #0A0A0A;">
-    <div class="absolute inset-0 pointer-events-none" style="background-image: linear-gradient(rgba(59,130,246,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(59,130,246,0.03) 1px, transparent 1px); background-size: 56px 56px;"></div>
-    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[420px] pointer-events-none" style="background: radial-gradient(ellipse at 50% 100%, rgba(59,130,246,0.09) 0%, transparent 68%);"></div>
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[280px] pointer-events-none" style="background: radial-gradient(ellipse at 50% 0%, rgba(59,130,246,0.07) 0%, transparent 70%);"></div>
+    <div class="absolute inset-0 pointer-events-none" style="background-image: none; background-size: 56px 56px;"></div>
+    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[900px] h-[420px] pointer-events-none" style="background: rgba(59,130,246,0.09);"></div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[280px] pointer-events-none" style="background: rgba(59,130,246,0.07);"></div>
     <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-16 lg:mb-20 section-fade">
             <div class="inline-flex items-center gap-2 mb-5 px-4 py-1.5 rounded-full" style="background: rgba(59,130,246,0.07); border: 1px solid rgba(59,130,246,0.18);">
@@ -13,7 +13,7 @@
             </div>
             <h2 class="text-4xl sm:text-5xl font-black tracking-tight leading-[1.1] mb-5">
                 Your customers speak.<br>
-                <span style="background: linear-gradient(135deg, #ffffff 0%, #93c5fd 45%, #3B82F6 90%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Revenue appears instantly.</span>
+                <span style="background: #93c5fd; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Revenue appears instantly.</span>
             </h2>
             <p class="text-gray-400 text-[16.5px] leading-relaxed">
                 The world's most frictionless booking experience &mdash; passengers speak a single voice command in any language, and the AI instantly finds vehicles, quotes fares, and confirms bookings.
@@ -50,7 +50,7 @@
                                 <div class="mic-ring" style="animation-delay: 1.4s;"></div>
                                 <button id="mic-btn" type="button" aria-label="Toggle voice input"
                                     class="mic-btn-listening relative w-full h-full rounded-full flex items-center justify-center cursor-pointer transition-all duration-300 hover:scale-105 active:scale-95 select-none"
-                                    style="background: linear-gradient(135deg, rgba(59,130,246,0.22) 0%, rgba(59,130,246,0.09) 100%); border: 2px solid rgba(59,130,246,0.4);">
+                                    style="background: rgba(59,130,246,0.09); border: 2px solid rgba(59,130,246,0.4);">
                                     <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#3B82F6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
                                 </button>
                             </div>
@@ -79,7 +79,7 @@
                                     <div class="text-white text-[18px] font-semibold leading-snug">"Airport to City Center"<span class="cursor-blink text-blue-400 ml-0.5 font-light">|</span></div>
                                     <div class="flex items-center gap-2 mt-2.5">
                                         <span class="text-[11px] text-gray-600 flex-shrink-0">Confidence</span>
-                                        <div class="flex-1 h-[3px] rounded-full" style="background: rgba(255,255,255,0.06);"><div class="h-full rounded-full" style="width: 96%; background: linear-gradient(90deg, #3B82F6, #60a5fa);"></div></div>
+                                        <div class="flex-1 h-[3px] rounded-full" style="background: rgba(255,255,255,0.06);"><div class="h-full rounded-full" style="width: 96%; background: #60a5fa;"></div></div>
                                         <span class="text-[11px] text-blue-400 font-bold flex-shrink-0">96%</span>
                                     </div>
                                 </div>

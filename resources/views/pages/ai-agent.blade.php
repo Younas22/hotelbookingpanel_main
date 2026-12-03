@@ -4,15 +4,15 @@
 <section id="ai-call-agent" class="relative py-28 lg:py-36 overflow-hidden" style="background: #0A0A0A;">
 
     <!-- Grid overlay -->
-    <div class="absolute inset-0 pointer-events-none" style="background-image: linear-gradient(rgba(59,130,246,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(59,130,246,0.03) 1px, transparent 1px); background-size: 56px 56px;"></div>
+    <div class="absolute inset-0 pointer-events-none" style="background-image: none; background-size: 56px 56px;"></div>
 
     <!-- Top ambient glow -->
     <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[420px] pointer-events-none"
-         style="background: radial-gradient(ellipse at 50% 0%, rgba(59,130,246,0.09) 0%, transparent 65%);"></div>
+         style="background: rgba(59,130,246,0.09);"></div>
 
     <!-- Bottom ambient glow -->
     <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[700px] h-[320px] pointer-events-none"
-         style="background: radial-gradient(ellipse at 50% 100%, rgba(59,130,246,0.06) 0%, transparent 65%);"></div>
+         style="background: rgba(59,130,246,0.06);"></div>
 
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
 
@@ -25,7 +25,7 @@
             </div>
             <h2 class="text-[36px] sm:text-[48px] lg:text-[58px] font-black text-white leading-[1.06] tracking-tight mb-6">
                 Fire your dispatcher.<br class="hidden sm:block">
-                <span style="background: linear-gradient(135deg, #3B82F6 30%, #93c5fd); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Your AI never sleeps.</span>
+                <span style="background: #93c5fd; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">Your AI never sleeps.</span>
             </h2>
             <p class="text-gray-400 text-[17px] leading-relaxed max-w-2xl mx-auto">
                 Every call answered instantly &mdash; 2 AM, Christmas morning, every weekend. The AI collects trip details, quotes real-time pricing, checks availability, and confirms bookings automatically. No human delays. No missed bookings. No staff dependency. Your operation runs 24/7 on autopilot.
@@ -48,7 +48,7 @@
                                     <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/>
                                 </svg>
                             </div>
-                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: linear-gradient(to bottom, rgba(59,130,246,0.28), rgba(59,130,246,0.05));"></div>
+                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: rgba(59,130,246,0.05);"></div>
                         </div>
                         <div class="pb-6 pt-1">
                             <h3 class="text-white font-bold text-[17px] mb-1.5 group-hover:text-blue-300 transition-colors duration-200">Customer Calls In</h3>
@@ -65,7 +65,7 @@
                                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
                                 </svg>
                             </div>
-                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: linear-gradient(to bottom, rgba(59,130,246,0.28), rgba(59,130,246,0.05));"></div>
+                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: rgba(59,130,246,0.05);"></div>
                         </div>
                         <div class="pb-6 pt-1">
                             <h3 class="text-white font-bold text-[17px] mb-1.5 group-hover:text-blue-300 transition-colors duration-200">Collects Trip Details</h3>
@@ -82,7 +82,7 @@
                                     <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
                                 </svg>
                             </div>
-                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: linear-gradient(to bottom, rgba(59,130,246,0.28), rgba(59,130,246,0.05));"></div>
+                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: rgba(59,130,246,0.05);"></div>
                         </div>
                         <div class="pb-6 pt-1">
                             <h3 class="text-white font-bold text-[17px] mb-1.5 group-hover:text-blue-300 transition-colors duration-200">Instant Pricing Quote</h3>
@@ -99,7 +99,7 @@
                                     <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
                                 </svg>
                             </div>
-                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: linear-gradient(to bottom, rgba(59,130,246,0.28), rgba(59,130,246,0.05));"></div>
+                            <div class="w-px flex-1 min-h-[36px] my-2" style="background: rgba(59,130,246,0.05);"></div>
                         </div>
                         <div class="pb-6 pt-1">
                             <h3 class="text-white font-bold text-[17px] mb-1.5 group-hover:text-blue-300 transition-colors duration-200">Live Availability Check</h3>
@@ -131,7 +131,7 @@
                 <div class="relative">
 
                     <!-- Outer glow halo -->
-                    <div class="absolute -inset-6 rounded-3xl pointer-events-none" style="background: radial-gradient(ellipse at 50% 50%, rgba(59,130,246,0.12) 0%, transparent 68%);"></div>
+                    <div class="absolute -inset-6 rounded-3xl pointer-events-none" style="background: rgba(59,130,246,0.12);"></div>
 
                     <!-- Call card -->
                     <div class="ai-call-card relative rounded-2xl overflow-hidden"
@@ -143,7 +143,7 @@
                             <div class="flex items-center gap-3">
                                 <!-- AI avatar -->
                                 <div class="relative w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0"
-                                     style="background: linear-gradient(135deg, #1d4ed8, #3B82F6); box-shadow: 0 0 18px rgba(59,130,246,0.45);">
+                                     style="background: #3B82F6; box-shadow: 0 0 18px rgba(59,130,246,0.45);">
                                     <svg width="17" height="17" viewBox="0 0 24 24" fill="white" stroke="none">
                                         <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/>
                                     </svg>
@@ -182,7 +182,7 @@
                             <!-- AI: greeting -->
                             <div class="flex items-end gap-2.5 ai-bubble-reveal" style="transition-delay: 0.05s">
                                 <div class="w-7 h-7 rounded-full flex-shrink-0 flex items-center justify-center"
-                                     style="background: linear-gradient(135deg, #1d4ed8, #3B82F6);">
+                                     style="background: #3B82F6;">
                                     <svg width="11" height="11" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
                                 </div>
                                 <div class="max-w-[80%]">
@@ -212,7 +212,7 @@
                             <!-- AI: pricing + availability -->
                             <div class="flex items-end gap-2.5 ai-bubble-reveal" style="transition-delay: 0.44s">
                                 <div class="w-7 h-7 rounded-full flex-shrink-0 flex items-center justify-center"
-                                     style="background: linear-gradient(135deg, #1d4ed8, #3B82F6);">
+                                     style="background: #3B82F6;">
                                     <svg width="11" height="11" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
                                 </div>
                                 <div class="max-w-[84%]">
@@ -266,7 +266,7 @@
                             <!-- AI: booking confirmed -->
                             <div class="flex items-end gap-2.5 ai-bubble-reveal" style="transition-delay: 0.82s">
                                 <div class="w-7 h-7 rounded-full flex-shrink-0 flex items-center justify-center"
-                                     style="background: linear-gradient(135deg, #1d4ed8, #3B82F6);">
+                                     style="background: #3B82F6;">
                                     <svg width="11" height="11" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H7l5-8v4h4l-5 8z"/></svg>
                                 </div>
                                 <div class="max-w-[84%]">
@@ -312,7 +312,7 @@
                                 <!-- End call (large red) -->
                                 <button id="ai-end-call-btn"
                                         class="w-[58px] h-[58px] rounded-full flex items-center justify-center transition-all duration-200"
-                                        style="background: linear-gradient(135deg, #dc2626, #ef4444); box-shadow: 0 0 24px rgba(239,68,68,0.35);"
+                                        style="background: #ef4444; box-shadow: 0 0 24px rgba(239,68,68,0.35);"
                                         onmouseenter="this.style.boxShadow='0 0 36px rgba(239,68,68,0.55)'; this.style.transform='scale(1.07)'"
                                         onmouseleave="this.style.boxShadow='0 0 24px rgba(239,68,68,0.35)'; this.style.transform='scale(1)'"
                                         title="End call">
@@ -349,7 +349,7 @@
             <p class="text-gray-500 text-[14px] mb-4">Want to see the AI agent in action? Watch a live demo on WhatsApp.</p>
             <a href="https://wa.me/923460820722?text=Hi%2C%20I%27m%20interested%20in%20LimoSchedule.%20Can%20you%20show%20me%20a%20live%20demo%3F" target="_blank" rel="noopener"
                class="wa-hero-cta inline-flex items-center gap-2.5 font-bold px-7 py-3.5 rounded-xl text-[14px] text-white"
-               style="background: linear-gradient(135deg, #16a34a, #22c55e); animation: wa-pulse-glow 2.5s ease-in-out infinite;">
+               style="background: #22c55e; animation: wa-pulse-glow 2.5s ease-in-out infinite;">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.99 0C5.376 0 0 5.373 0 11.988c0 2.104.549 4.14 1.595 5.945L0 24l6.335-1.652A11.981 11.981 0 0011.99 24C18.604 24 18.604 18.627 24 12.012 24 5.373 18.604 0 11.99 0zm.01 21.823a9.886 9.886 0 01-5.03-1.372l-.362-.214-3.762.981.999-3.649-.235-.374a9.837 9.837 0 01-1.511-5.195c0-5.452 4.443-9.893 9.901-9.893 5.452 0 9.895 4.441 9.895 9.893 0 5.452-4.443 9.823-9.895 9.823z"/></svg>
                 Get Instant Demo on WhatsApp
             </a>
