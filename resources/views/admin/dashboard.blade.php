@@ -86,8 +86,8 @@
                             <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Email</th>
                             <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">WhatsApp</th>
                             <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Country</th>
-                            <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Employees</th>
-                            <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Budget</th>
+                            <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Business Type</th>
+                            <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Solution</th>
                             <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Date</th>
                             <th class="text-left px-5 py-3 text-xs font-semibold uppercase tracking-wide" style="color: #94a3b8;">Action</th>
                         </tr>
@@ -103,8 +103,8 @@
                             </td>
                             <td class="px-5 py-3.5" style="color: #475569;">{{ $req->whatsapp ?? '—' }}</td>
                             <td class="px-5 py-3.5" style="color: #475569;">{{ $req->country ?? '—' }}</td>
-                            <td class="px-5 py-3.5" style="color: #475569;">{{ $req->total_employees ?? '—' }}</td>
-                            <td class="px-5 py-3.5 font-semibold" style="color: #1d4ed8;">{{ $req->budget ?? '—' }}</td>
+                            <td class="px-5 py-3.5" style="color: #475569;">{{ $req->business_type ?? $req->total_employees ?? '—' }}</td>
+                            <td class="px-5 py-3.5 font-semibold" style="color: #1d4ed8;">{{ $req->interested_solution ?? $req->budget ?? '—' }}</td>
                             <td class="px-5 py-3.5 whitespace-nowrap" style="color: #64748b;">
                                 {{ $req->created_at ? $req->created_at->format('d M Y') : '—' }}
                             </td>
