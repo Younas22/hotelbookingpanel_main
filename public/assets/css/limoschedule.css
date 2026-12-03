@@ -1131,3 +1131,4 @@ html, body { overflow-x: hidden; }
 .hbp-head--center > .hbp-icon { display: flex; margin: 0 auto 16px; }
 .hbp-demo__body .hbp-tag, .hbp-price__main .hbp-tag { align-self: flex-start; }
 .hbp-btn svg, .hbp-link svg { width: 16px; height: 16px; flex-shrink: 0; }
+button.hbp-nav-dd__btn { display: inline-flex; align-items: center; gap: 4px; }
