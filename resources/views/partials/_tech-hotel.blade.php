@@ -36,14 +36,20 @@
             <div>
                 <span class="hbp-eyebrow">Hotel supplier integrations</span>
                 <h3 class="hbp-h3 hbp-mt-16">Connect global hotel inventory</h3>
-                <p class="hbp-body">Supplier connections available through our TravelBookingPanel technology. Each supplier is activated with your own supplier account.</p>
+                <p class="hbp-body">Hotel supplier APIs built into our TravelBookingPanel technology, so supplier hotels appear next to your own. Each supplier is activated with your own supplier account.</p>
             </div>
             <ul class="hbp-supplier-list">
-                <li>WebBeds</li>
-                <li>Hotelbeds</li>
-                <li>TBO Hotels</li>
-                <li>Agoda</li>
-                <li>RateHawk</li>
+                @foreach ([['webbeds', 'WebBeds'], ['hotelbeds', 'Hotelbeds'], ['agoda', 'Agoda']] as [$file, $label])
+                    <li>
+                        <img src="{{ url('public/assets/img/suppliers/' . $file . '.png') }}" width="225" height="225" alt="{{ $label }} logo" loading="lazy" decoding="async">
+                        <span>{{ $label }}<small>Integrated</small></span>
+                    </li>
+                @endforeach
+                @foreach (['TBO Hotels', 'RateHawk'] as $label)
+                    <li class="is-text">
+                        <span>{{ $label }}<small>On request</small></span>
+                    </li>
+                @endforeach
             </ul>
         </div>
     </div>

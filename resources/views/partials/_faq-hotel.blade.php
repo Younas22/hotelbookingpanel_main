@@ -20,7 +20,7 @@
         ['Which payment gateways are supported?',
          'Online payment is part of the checkout. Share the gateway you plan to use and we will confirm whether it is supported out of the box or quote the integration.'],
         ['Can I integrate external hotel APIs?',
-         'Yes. Hotel supplier connections are available for WebBeds, Hotelbeds, TBO Hotels, Agoda and RateHawk, so you can sell their inventory next to your own hotels. Each supplier is activated with your own supplier account; other suppliers can be added as custom development.'],
+         'Yes. WebBeds, Hotelbeds and Agoda are integrated, so you can sell their hotel inventory next to your own hotels. TBO Hotels and RateHawk are available on request. Each supplier is activated with your own supplier account; other suppliers can be added as custom development.'],
         ['Is installation assistance available?',
          'Yes. Installation assistance is included. A standard shared, VPS or cloud hosting plan with PHP and MySQL is enough, and most standard installations are live within 24 hours of purchase.'],
         ['What technical support is included?',
