@@ -390,3 +390,42 @@ setTimeout(function () {
         });
     });
 }());
+
+/* ── HotelBookingPanel redesign: nav dropdown + lead tracking ── */
+(function () {
+    'use strict';
+
+    /* Solutions dropdown: click/keyboard support for touch devices */
+    document.querySelectorAll('.hbp-nav-dd').forEach(function (dd) {
+        var btn = dd.querySelector('.hbp-nav-dd__btn');
+        if (!btn) return;
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = dd.classList.toggle('open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+            dd.classList.remove('open');
+            btn.setAttribute('aria-expanded', 'false');
+        });
+        dd.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { dd.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+        });
+    });
+
+    /* Analytics helper — pushes to dataLayer / gtag only if they exist. */
+    function track(name, params) {
+        params = params || {};
+        try {
+            if (window.dataLayer && typeof window.dataLayer.push === 'function') window.dataLayer.push(Object.assign({ event: name }, params));
+            if (typeof window.gtag === 'function') window.gtag('event', name, params);
+        } catch (err) { /* never break the page for analytics */ }
+    }
+    window.hbpTrack = track;
+
+    /* CTA clicks are tracked as clicks only — never as leads. */
+    document.addEventListener('click', function (e) {
+        var el = e.target.closest ? e.target.closest('[data-cta]') : null;
+        if (el) track('cta_click', { cta_id: el.getAttribute('data-cta') });
+    });
+})();
