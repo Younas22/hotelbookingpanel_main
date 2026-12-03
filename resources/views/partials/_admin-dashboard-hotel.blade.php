@@ -1,14 +1,14 @@
 {{-- HOTELBOOKINGPANEL — CENTRALIZED ADMIN DASHBOARD --}}
 @php
     $admin = [
-        ['building', 'Hotels, rooms & amenities', 'Add hotels, room types, photos and amenities.'],
-        ['tag',      'Room pricing & seasonal rates', 'Base prices plus date-range rates for peak periods.'],
-        ['calendar', 'Availability', 'Control which rooms can be sold, and when.'],
-        ['layers',   'Reservations & bookings', 'View, confirm, modify or cancel bookings from every channel.'],
+        ['chart',    'Dashboard & analytics', 'Bookings, revenue, customers, sales trend and bookings by service.'],
+        ['building', 'Hotels, rooms & rates', 'Hotels, room types, amenities, pricing and availability.'],
+        ['layers',   'Bookings', 'View, confirm, modify or cancel bookings from the website and agents.'],
+        ['globe',    'Hotel suppliers', 'Manage supplier connections such as WebBeds from the admin panel.'],
         ['users',    'Customers & agents', 'Customer profiles and travel agent accounts in one place.'],
-        ['card',     'Payment tracking', 'See paid, pending and refunded bookings.'],
-        ['star',     'Coupons', 'Discount codes with expiry dates and usage limits.'],
-        ['chart',    'Revenue reports & analytics', 'Revenue, booking trends and performance reports.'],
+        ['message',  'Support tickets & messages', 'Answer customer and agent tickets and enquiries.'],
+        ['card',     'Payments & currencies', 'Payment status per booking and multiple display currencies.'],
+        ['file',     'Content & languages', 'Edit website content and manage interface languages.'],
     ];
 @endphp
 <section id="admin-dashboard" class="hbp hbp-section hbp-section--surface" aria-labelledby="hbp-admin-title">
@@ -36,27 +36,13 @@
             </div>
 
             <div class="section-fade">
-                <div class="hbp-frame" aria-label="Illustrative admin dashboard preview">
-                    <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/admin/dashboard</span></div>
-                    <div class="hbp-ui hbp-ui--lg">
-                        <div class="hbp-ui__side"><b>Admin panel</b><span class="on">Dashboard</span><span>Hotels</span><span>Rooms &amp; rates</span><span>Bookings</span><span>Customers</span><span>Agents</span><span>Payments</span><span>Coupons</span><span>Reports</span></div>
-                        <div class="hbp-ui__main">
-                            <div class="hbp-ui__title">Dashboard overview <span class="hbp-pill">This month</span></div>
-                            <div class="hbp-ui__tiles">
-                                <div class="hbp-ui__tile"><small>Revenue</small><b>Report</b></div>
-                                <div class="hbp-ui__tile"><small>Bookings</small><b>By channel</b></div>
-                                <div class="hbp-ui__tile"><small>Payments</small><b>Status</b></div>
-                            </div>
-                            <div class="hbp-ui__bars" aria-hidden="true"><i class="h40"></i><i class="h55"></i><i class="h45"></i><i class="h70"></i><i class="h60"></i><i class="h85 on"></i></div>
-                            <div class="hbp-ui__rows">
-                                <div class="hbp-ui__row"><span>New booking · Website</span><span class="hbp-pill hbp-pill--ok">Paid</span></div>
-                                <div class="hbp-ui__row"><span>New booking · Agent portal</span><span class="hbp-pill hbp-pill--wait">Pending</span></div>
-                                <div class="hbp-ui__row"><span>Seasonal rate updated</span><span class="hbp-pill">Rates</span></div>
-                            </div>
-                        </div>
+                <figure class="m-0">
+                    <div class="hbp-frame">
+                        <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/admin/dashboard</span></div>
+                        <img src="{{ url('public/assets/img/product/admin-dashboard.webp') }}" width="1400" height="665" alt="Admin dashboard with total bookings, visa requests, revenue, customers, sales performance chart and bookings by service" loading="lazy" decoding="async">
                     </div>
-                </div>
-                <p class="hbp-caption"><span class="hbp-illus">Illustrative preview. Explore the real admin panel in the live demo.</span></p>
+                    <figcaption class="hbp-caption"><strong>Admin dashboard</strong><span>From the live demo</span></figcaption>
+                </figure>
             </div>
         </div>
     </div>

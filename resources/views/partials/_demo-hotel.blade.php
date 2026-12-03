@@ -23,45 +23,34 @@
                 </div>
             </article>
 
-            {{-- B2B demo (no public credentials — on request) --}}
+            {{-- B2B demo --}}
             <article id="demo-b2b" class="hbp-card hbp-demo section-fade">
-                <div class="hbp-demo__preview" aria-label="Illustrative agent portal preview">
-                    <div class="hbp-ui">
-                        <div class="hbp-ui__side"><b>Agent</b><span class="on">Dashboard</span><span>Search</span><span>Bookings</span></div>
-                        <div class="hbp-ui__main">
-                            <div class="hbp-ui__title">Agent dashboard</div>
-                            <div class="hbp-ui__rows">
-                                <div class="hbp-ui__row"><span>Client booking</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                                <div class="hbp-ui__row"><span>Client booking</span><span class="hbp-pill hbp-pill--wait">Pending</span></div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="hbp-demo__preview">
+                    <img src="{{ url('public/assets/img/product/b2b-agent-dashboard.webp') }}" width="1400" height="658" alt="Travel agent portal demo dashboard with wallet balance and bookings" loading="lazy" decoding="async">
                 </div>
                 <div class="hbp-demo__body">
                     <span class="hbp-tag hbp-tag--dark">B2B</span>
                     <h3 class="hbp-h3 hbp-mt-16">B2B Travel Agent Portal Demo</h3>
-                    <p class="hbp-body">See how agents log in, search hotels and manage bookings for their clients. Agent demo access is provided on request so we can walk you through it.</p>
+                    <p class="hbp-body">Log in as a travel agent: check the wallet, set your fee, book for clients and review your bookings.</p>
+                    <div class="hbp-creds">
+                        <span>Email: <code>agent@hotelbookingpanel.com</code></span>
+                        <span>Password: <code>demoagent</code></span>
+                    </div>
                     <div class="hbp-actions">
-                        <a href="{{ route('contact') }}#quote" class="hbp-btn hbp-btn--primary hbp-btn--block" data-cta="demo-b2b">Request Agent Demo Access</a>
+                        <a href="https://demo.hotelbookingpanel.com/login" target="_blank" rel="noopener" class="hbp-btn hbp-btn--primary hbp-btn--block" data-cta="demo-b2b">Open Agent Demo</a>
                     </div>
                 </div>
             </article>
 
             {{-- Admin demo --}}
             <article id="demo-admin" class="hbp-card hbp-demo section-fade">
-                <div class="hbp-demo__preview" aria-label="Illustrative admin dashboard preview">
-                    <div class="hbp-ui">
-                        <div class="hbp-ui__side"><b>Admin</b><span class="on">Dashboard</span><span>Hotels</span><span>Bookings</span><span>Reports</span></div>
-                        <div class="hbp-ui__main">
-                            <div class="hbp-ui__title">Overview</div>
-                            <div class="hbp-ui__bars" aria-hidden="true"><i class="h40"></i><i class="h60"></i><i class="h50"></i><i class="h85 on"></i></div>
-                        </div>
-                    </div>
+                <div class="hbp-demo__preview">
+                    <img src="{{ url('public/assets/img/product/admin-dashboard.webp') }}" width="1400" height="665" alt="Admin dashboard demo with bookings, revenue and customers" loading="lazy" decoding="async">
                 </div>
                 <div class="hbp-demo__body">
                     <span class="hbp-tag hbp-tag--muted">Admin</span>
                     <h3 class="hbp-h3 hbp-mt-16">Admin Dashboard Demo</h3>
-                    <p class="hbp-body">Explore hotel and room management, reservations, customers, reports and settings.</p>
+                    <p class="hbp-body">Explore hotels, bookings, suppliers, customers, support tickets, reports and settings.</p>
                     <div class="hbp-creds">
                         <span>Email: <code>admin@hotelbookingpanel.com</code></span>
                         <span>Password: <code>password</code></span>

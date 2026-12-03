@@ -25,11 +25,26 @@
                     </div>
                     <div class="hbp-card hbp-card--flat">
                         <span class="hbp-icon">@include('partials._hbp-icon', ['n' => 'layers'])</span>
-                        <h3 class="hbp-h3">External hotel APIs</h3>
-                        <p class="hbp-body">Supplier and bed-bank connections are delivered as custom integration work, quoted separately per supplier.</p>
+                        <h3 class="hbp-h3">Hotel supplier APIs</h3>
+                        <p class="hbp-body">Add worldwide hotel inventory from bed banks and hotel suppliers next to your own contracted hotels.</p>
                     </div>
                 </div>
             </div>
+        </div>
+
+        <div id="hotel-suppliers" class="hbp-suppliers section-fade">
+            <div>
+                <span class="hbp-eyebrow">Hotel supplier integrations</span>
+                <h3 class="hbp-h3 hbp-mt-16">Connect global hotel inventory</h3>
+                <p class="hbp-body">Supplier connections available through our TravelBookingPanel technology. Each supplier is activated with your own supplier account.</p>
+            </div>
+            <ul class="hbp-supplier-list">
+                <li>WebBeds</li>
+                <li>Hotelbeds</li>
+                <li>TBO Hotels</li>
+                <li>Agoda</li>
+                <li>RateHawk</li>
+            </ul>
         </div>
     </div>
 </section>

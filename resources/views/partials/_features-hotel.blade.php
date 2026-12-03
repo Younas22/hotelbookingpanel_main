@@ -19,39 +19,19 @@
             </article>
 
             <article class="hbp-eco__item section-fade">
-                <div class="hbp-frame" aria-label="Illustrative agent portal preview">
-                    <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/agent</span></div>
-                    <div class="hbp-ui">
-                        <div class="hbp-ui__side"><b>Agent</b><span class="on">Dashboard</span><span>Search hotels</span><span>My bookings</span><span>Profile</span></div>
-                        <div class="hbp-ui__main">
-                            <div class="hbp-ui__title">Agent dashboard</div>
-                            <div class="hbp-ui__rows">
-                                <div class="hbp-ui__row"><span>Client booking · 2 rooms</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                                <div class="hbp-ui__row"><span>Client booking · 1 room</span><span class="hbp-pill hbp-pill--wait">Pending</span></div>
-                                <div class="hbp-ui__row"><span>Client booking · 3 rooms</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="hbp-frame">
+                    <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/agent/dashboard</span></div>
+                    <img src="{{ url('public/assets/img/product/b2b-agent-dashboard.webp') }}" width="1400" height="658" alt="B2B travel agent dashboard with wallet balance, bookings, agent fee setting and quick booking shortcuts" loading="lazy" decoding="async">
                 </div>
                 <p class="hbp-eco__num hbp-mt-32">02 · FOR TRAVEL AGENTS</p>
                 <h3 class="hbp-h3">B2B Agent Portal</h3>
-                <p class="hbp-body">A separate login for agencies and agents to search hotels, book for their clients and manage their own bookings.</p>
+                <p class="hbp-body">A separate login for agencies and agents to book for their clients, manage their wallet and bookings, and set their own fee.</p>
             </article>
 
             <article class="hbp-eco__item section-fade">
-                <div class="hbp-frame" aria-label="Illustrative admin dashboard preview">
-                    <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/admin</span></div>
-                    <div class="hbp-ui">
-                        <div class="hbp-ui__side"><b>Admin</b><span class="on">Dashboard</span><span>Hotels &amp; rooms</span><span>Bookings</span><span>Customers</span><span>Agents</span></div>
-                        <div class="hbp-ui__main">
-                            <div class="hbp-ui__title">Bookings by channel</div>
-                            <div class="hbp-ui__bars" aria-hidden="true"><i class="h40"></i><i class="h55"></i><i class="h35"></i><i class="h70 on"></i><i class="h50"></i><i class="h85 on"></i></div>
-                            <div class="hbp-ui__rows">
-                                <div class="hbp-ui__row"><span>Website (B2C)</span><span class="hbp-pill">Direct</span></div>
-                                <div class="hbp-ui__row"><span>Agent portal (B2B)</span><span class="hbp-pill">Agents</span></div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="hbp-frame">
+                    <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">your-brand.com/admin/dashboard</span></div>
+                    <img src="{{ url('public/assets/img/product/admin-dashboard.webp') }}" width="1400" height="665" alt="Admin dashboard with bookings, revenue, customers and sales performance chart" loading="lazy" decoding="async">
                 </div>
                 <p class="hbp-eco__num hbp-mt-32">03 · FOR YOUR TEAM</p>
                 <h3 class="hbp-h3">Admin Management Dashboard</h3>
@@ -61,7 +41,7 @@
 
         <div class="hbp-eco__hub section-fade">
             <span><strong>Shared data:</strong> hotels · rooms · rates · availability · bookings · payments</span>
-            <span class="hbp-illus">Agent portal and admin previews are illustrative; the website preview is from the live demo.</span>
+            <span class="hbp-illus">All three previews are screenshots from the live demo.</span>
         </div>
     </div>
 </section>

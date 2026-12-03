@@ -41,10 +41,11 @@
                 <ul class="hbp-checks hbp-checks--2col">
                     <li>Agent login and dashboard</li>
                     <li>Hotel search and booking</li>
-                    <li>Agent booking management</li>
-                    <li>Booking history</li>
+                    <li>Prepaid wallet and top-ups</li>
+                    <li>Agent fee on flight prices</li>
+                    <li>Booking history and spend</li>
+                    <li>Agent support tickets</li>
                 </ul>
-                <p class="hbp-small hbp-mt-16">Agent pricing rules and commercial tools are scoped per project — our team will confirm what is included in your quote.</p>
                 <div class="hbp-actions">
                     <a href="{{ route('demo') }}#demo-b2b" class="hbp-btn hbp-btn--outline">Explore B2B Agent Experience @include('partials._hbp-icon', ['n' => 'arrow'])</a>
                 </div>

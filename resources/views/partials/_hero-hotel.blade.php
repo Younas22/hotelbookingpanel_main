@@ -36,24 +36,10 @@
                         <img src="{{ url('public/assets/img/product/b2c-search.webp') }}" width="1200" height="532" alt="HotelBookingPanel customer booking website with hotel search by destination, check-in, check-out and travellers" loading="eager" decoding="async">
                     </div>
 
-                    {{-- Admin dashboard: illustrative --}}
-                    <div class="hbp-frame hbp-hero__float" aria-label="Illustrative admin dashboard preview">
+                    {{-- Admin dashboard: real screenshot --}}
+                    <div class="hbp-frame hbp-hero__float">
                         <div class="hbp-frame__bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="hbp-frame__url">Admin dashboard</span></div>
-                        <div class="hbp-ui">
-                            <div class="hbp-ui__side">
-                                <b>Admin</b>
-                                <span class="on">Dashboard</span><span>Hotels</span><span>Bookings</span><span>Agents</span><span>Payments</span>
-                            </div>
-                            <div class="hbp-ui__main">
-                                <div class="hbp-ui__title">Recent bookings <span class="hbp-pill">Live</span></div>
-                                <div class="hbp-ui__rows">
-                                    <div class="hbp-ui__row"><span>Direct · Website</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                                    <div class="hbp-ui__row"><span>Agent · B2B portal</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                                    <div class="hbp-ui__row"><span>Direct · Website</span><span class="hbp-pill hbp-pill--wait">Pending</span></div>
-                                    <div class="hbp-ui__row"><span>Agent · B2B portal</span><span class="hbp-pill hbp-pill--ok">Confirmed</span></div>
-                                </div>
-                            </div>
-                        </div>
+                        <img src="{{ url('public/assets/img/product/admin-dashboard.webp') }}" width="1400" height="665" alt="HotelBookingPanel admin dashboard with total bookings, revenue, customers, sales chart and bookings by service" loading="eager" decoding="async">
                     </div>
                 </div>
 
