@@ -13,12 +13,38 @@ class PublicController extends Controller
         $countries = Country::orderBy('name')->get();
 
         $seo = [
-            'title'       => 'HotelBookingPanel — Self-Hosted Automated Hotel Booking System',
-            'description' => 'Self-hosted, white-label hotel booking system. Install on your own server in 30 minutes. Full source code included. One-time license.',
+            'title'       => 'Hotel Booking Software | B2B & B2C Hotel Booking Platform',
+            'description' => 'Launch your own B2B and B2C hotel booking business with HotelBookingPanel. Get white-label hotel booking software, a travel agent portal, admin dashboard and full source code ownership.',
             'canonical'   => url('/'),
             'og_type'     => 'website',
-            'og_image'    => url('public/logo/favicon.png'),
-            'twitter_card'=> 'summary',
+            'og_image'    => url('public/assets/img/product/b2c-search.webp'),
+            'twitter_card'=> 'summary_large_image',
+            'schema'      => [
+                '@context' => 'https://schema.org',
+                '@graph'   => [
+                    [
+                        '@type' => 'Organization',
+                        'name'  => 'HotelBookingPanel',
+                        'url'   => url('/'),
+                        'logo'  => url('public/logo/logo-white.png'),
+                        'email' => 'sales@hotelbookingpanel.com',
+                    ],
+                    [
+                        '@type'               => 'SoftwareApplication',
+                        'name'                => 'HotelBookingPanel',
+                        'applicationCategory' => 'BusinessApplication',
+                        'operatingSystem'     => 'Web',
+                        'description'         => 'White-label B2B and B2C hotel booking software with a customer booking website, travel agent portal, admin dashboard and full source code.',
+                        'url'                 => url('/'),
+                        'offers'              => [
+                            '@type'         => 'Offer',
+                            'price'         => '5999',
+                            'priceCurrency' => 'USD',
+                            'description'   => 'Complete Package — one-time licence',
+                        ],
+                    ],
+                ],
+            ],
         ];
 
         return view('home', compact('countries', 'seo'));
@@ -27,8 +53,8 @@ class PublicController extends Controller
     public function features()
     {
         $seo = [
-            'title'       => 'Features — HotelBookingPanel',
-            'description' => 'Explore all features of HotelBookingPanel: online booking engine, channel manager, admin dashboard, guest portal, and more.',
+            'title'       => 'Hotel Booking Software Features — B2C, B2B & Admin | HotelBookingPanel',
+            'description' => 'Explore HotelBookingPanel features: B2C hotel booking engine, B2B travel agent portal, admin dashboard, hotel and room management, rates, payments and reports.',
             'canonical'   => route('features'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
@@ -40,7 +66,7 @@ class PublicController extends Controller
     public function pricing()
     {
         $seo = [
-            'title'       => 'Pricing — HotelBookingPanel',
+            'title'       => 'Hotel Booking Software Pricing — One-Time Licence | HotelBookingPanel',
             'description' => 'One-time license. Own your hotel booking software forever. No monthly fees, no commissions, full source code included.',
             'canonical'   => route('pricing'),
             'og_type'     => 'website',
@@ -53,8 +79,8 @@ class PublicController extends Controller
     public function demo()
     {
         $seo = [
-            'title'       => 'Book a Demo — HotelBookingPanel',
-            'description' => 'See HotelBookingPanel in action. Request a live demo and watch the full booking flow, admin panel, and guest experience.',
+            'title'       => 'Live Demo — Hotel Booking Website, Agent Portal & Admin | HotelBookingPanel',
+            'description' => 'Explore the HotelBookingPanel live demo: customer booking website, B2B travel agent portal and admin dashboard. Try the software before you buy.',
             'canonical'   => route('demo'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
@@ -92,8 +118,8 @@ class PublicController extends Controller
     public function adminPanel()
     {
         $seo = [
-            'title'       => 'Admin Panel — HotelBookingPanel',
-            'description' => 'Manage bookings, rooms, pricing, analytics, and your team from one powerful white-label admin dashboard. Complete control, zero limitations.',
+            'title'       => 'Hotel Booking Admin Dashboard | HotelBookingPanel',
+            'description' => 'Manage hotels, rooms, seasonal rates, availability, reservations, customers, agents, payments, coupons and reports from one white-label admin dashboard.',
             'canonical'   => route('admin-panel'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
@@ -105,8 +131,8 @@ class PublicController extends Controller
     public function howItWorks()
     {
         $seo = [
-            'title'       => 'How It Works — HotelBookingPanel',
-            'description' => 'See how HotelBookingPanel works in 3 simple steps: install on your server, configure your rooms and pricing, then go live and start taking automated bookings.',
+            'title'       => 'How It Works — Launch Your Hotel Booking Business | HotelBookingPanel',
+            'description' => 'Choose your package, configure your brand, deploy on your hosting and start managing direct and agent hotel bookings with HotelBookingPanel.',
             'canonical'   => route('how-it-works'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
@@ -119,7 +145,7 @@ class PublicController extends Controller
     {
         $seo = [
             'title'       => 'FAQ — HotelBookingPanel',
-            'description' => 'Answers to common questions about HotelBookingPanel: licensing, installation, features, and support.',
+            'description' => 'Answers about HotelBookingPanel hotel booking software: B2B and B2C bookings, agent portal, source code, licensing, payments, installation and support.',
             'canonical'   => route('faq'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
@@ -132,8 +158,8 @@ class PublicController extends Controller
     {
         $countries = Country::orderBy('name')->get();
         $seo = [
-            'title'       => 'Contact — HotelBookingPanel',
-            'description' => 'Get in touch with the HotelBookingPanel team. Request a demo, ask questions, or discuss your hotel business needs.',
+            'title'       => 'Get a Software Quote — HotelBookingPanel',
+            'description' => 'Request a quote for B2C hotel booking software, a B2B agent portal or a complete B2B + B2C platform. Talk to the HotelBookingPanel sales team.',
             'canonical'   => route('contact'),
             'og_type'     => 'website',
             'og_image'    => url('public/logo/favicon.png'),
