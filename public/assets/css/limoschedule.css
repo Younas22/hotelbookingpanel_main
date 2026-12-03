@@ -1137,3 +1137,8 @@ button.hbp-nav-dd__btn { display: inline-flex; align-items: center; gap: 4px; }
 .hbp-supplier-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 @media (min-width: 640px) { .hbp-supplier-list { grid-template-columns: repeat(3, 1fr); } }
 .hbp-supplier-list li { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 56px; padding: 10px; border: 1px solid var(--hbp-border); border-radius: 8px; background: var(--hbp-surface); font-size: .9375rem; font-weight: 700; color: var(--hbp-ink); letter-spacing: -0.01em; }
+.hbp-supplier-list li { justify-content: flex-start; gap: 12px; text-align: left; background: #fff; }
+.hbp-supplier-list li img { width: 44px; height: 44px; border-radius: 8px; object-fit: contain; flex-shrink: 0; border: 1px solid var(--hbp-border); }
+.hbp-supplier-list li span { display: flex; flex-direction: column; line-height: 1.2; }
+.hbp-supplier-list li small { font-size: 11px; font-weight: 600; color: var(--hbp-muted); margin-top: 3px; }
+.hbp-supplier-list li.is-text { background: var(--hbp-surface); }
